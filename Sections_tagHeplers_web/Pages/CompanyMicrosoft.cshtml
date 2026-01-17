@@ -1,0 +1,38 @@
+@page
+@model Sections_tagHeplers_web.Pages.CompanyMicrosoftModel
+@{
+    ViewData["Title"] = "Microsoft Corp";
+}
+
+@section Styles {
+    <style>
+        .microsoft-header {
+            background-color: #0078d4;
+            color: white;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        .desc-text {
+            font-size: 1.2rem;
+            color: #333;
+        }
+    </style>
+}
+
+@section CompanyName {
+    <div class="microsoft-header">
+        <h1>Microsoft Corporation</h1>
+    </div>
+}
+
+@section CompanyDescription {
+    <div class="alert alert-info">
+        <p class="desc-text">
+            Microsoft — багатонаціональна технологічна корпорація, яка виробляє програмне забезпечення для комп'ютерів, 
+            побутову електроніку та персональні комп'ютери.
+        </p>
+    </div>
+}
+
+<h3>Інша інформація на сторінці</h3>
+<p>Тут знаходиться основний контент (RenderBody), наприклад, список продуктів: Windows, Office, Azure.</p>
